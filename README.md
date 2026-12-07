@@ -13,9 +13,11 @@ You can use these files to look at how the games are built in Roblox Studio, stu
 * Jujutsu Shenanigans
 * NANAMI Gojo Vs Toji Ability Test
 * Sols RNG x Ado
+* The Strongest Battlegrounds
+* Grow a Garden
 
 ## Keywords
-roblox, rbxl, rbxl files, roblox game files, uncopylocked games, roblox studio, anime dimensions rbxl, jujutsu shenanigans rbxl, sols rng rbxl, death note roblox, bloxnote rbxl
+roblox, rbxl, rbxl files, roblox game files, uncopylocked games, roblox studio, anime dimensions rbxl, jujutsu shenanigans rbxl, sols rng rbxl, death note roblox, bloxnote rbxl, the strongest battlegrounds rbxl, grow a garden rbxl
 
 ## Disclaimer
 All files are provided for educational and research purposes. I do not own the original games. Please respect the intellectual property of the original developers.
