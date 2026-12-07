@@ -1,8 +1,17 @@
 ﻿# Famous Roblox Game Files
 
-This is a collection of `.rbxl` files for various Roblox games. All files in this repository are uncopylocked. 
+This is a collection of `.rbxl` files for popular Roblox games. All files in this repository are uncopylocked. 
 
-You can use these files to look at how the games are built in Roblox Studio, study the mechanics, or host your own private servers. 
+Developers can use these files to look at how the games are built in Roblox Studio, study their mechanics, or host their own private servers. 
+
+## What's Inside
+
+* **Gakuran:** High-fidelity map design, custom lighting, and realistic environment assets.
+* **The Strongest Battlegrounds:** Combat systems, hitboxes, and ability logic.
+* **Grow a Garden:** Idle progression systems, data saving, and UI layouts.
+* **Jujutsu Shenanigans:** Anime combat mechanics and VFX.
+* **Anime Dimensions:** Lobby systems and map design.
+* **Bloxnote, Bocchi The Rock STARRY, DEATH NOTE, NANAMI Gojo Vs Toji, Sols RNG x Ado:** Various maps and lobby files.
 
 ## Included Games
 
