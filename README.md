@@ -10,6 +10,7 @@ Developers can use these files to look at how the games are built in Roblox Stud
 * **The Strongest Battlegrounds:** Combat systems, hitboxes, and ability logic.
 * **Grow a Garden:** Idle progression systems, data saving, and UI layouts.
 * **Jujutsu Shenanigans:** Anime combat mechanics and VFX.
+* **Unseen Liminality:** Liminal space horror, atmospheric lighting, and level design.
 * **Anime Dimensions:** Lobby systems and map design.
 * **Bloxnote, Bocchi The Rock STARRY, DEATH NOTE, NANAMI Gojo Vs Toji, Sols RNG x Ado:** Various maps and lobby files.
 
@@ -25,9 +26,10 @@ Developers can use these files to look at how the games are built in Roblox Stud
 * Sols RNG x Ado
 * The Strongest Battlegrounds
 * Grow a Garden
+* Unseen Liminality
 
 ## Keywords
-roblox, rbxl, rbxl files, roblox game files, uncopylocked games, roblox studio, anime dimensions rbxl, jujutsu shenanigans rbxl, sols rng rbxl, death note roblox, bloxnote rbxl, the strongest battlegrounds rbxl, grow a garden rbxl, gakuran rbxl
+roblox, rbxl, rbxl files, roblox game files, uncopylocked games, roblox studio, anime dimensions rbxl, jujutsu shenanigans rbxl, sols rng rbxl, death note roblox, bloxnote rbxl, the strongest battlegrounds rbxl, grow a garden rbxl, gakuran rbxl, unseen liminality rbxl
 
 ## Disclaimer
 All files are provided for educational and research purposes. I do not own the original games. Please respect the intellectual property of the original developers.
